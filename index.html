@@ -1486,33 +1486,20 @@ code {
 <div class="layout">
 <aside class="sidebar" id="sidebar">
   <div class="brand"><div class="logo">S</div><div><strong>ShopPilot Docs</strong><small>مستندات فنی و راهنمای سیستم</small></div></div>
-  <div class="nav-label">راهنمای اصلی</div>
+  <div class="nav-label">مستندات اصلی</div>
   <nav class="nav">
-    <a href="#overview" class="active"><span>⌂</span>شروع و معرفی</a>
-    <a href="#workflow"><span>↗</span>نحوه عملکرد سیستم</a>
-    <a href="#architecture"><span>▦</span>معماری و فناوری</a>
-  </nav>
-  <div class="nav-label">بخش‌های محصول</div>
-  <nav class="nav">
+    <a href="#workflow" class="active"><span>⌂</span>معرفی و نحوه عملکرد</a>
     <a href="#panel"><span>▣</span>پنل مدیریت</a>
-    <a href="#dashboard"><span>◫</span>داشبورد</a>
-    <a href="#catalog"><span>▤</span>محصولات و انبار</a>
-    <a href="#orders"><span>▧</span>سفارش‌ها و پرداخت</a>
-    <a href="#customers"><span>♙</span>مشتریان</a>
-    <a href="#shipping"><span>⇢</span>مدیریت ارسال</a>
-    <a href="#reports"><span>▥</span>گزارش‌ها و مدیران</a>
     <a href="#bot"><span>◉</span>بات تلگرام</a>
-    <a href="#api"><span>⌘</span>API</a>
+    <a href="#api"><span>⌘</span>مستندات API</a>
   </nav>
-  <div class="nav-label">اطلاعات</div>
-  <nav class="nav"><a href="#security"><span>◇</span>امنیت و دسترسی</a><a href="#support"><span>?</span>پشتیبانی و توسعه</a></nav>
   <div class="sidebar-foot">Developed by MTA<br>Copyright © 2026 MTA</div>
 </aside>
 <main>
   <div class="mobile-head"><button class="menu" id="menuBtn" aria-label="باز کردن فهرست">☰</button><b>ShopPilot Documentation</b></div>
-  <div class="topline"><div class="crumb">مستندات / راهنمای سیستم</div><span class="version">نسخه مستندات · دسامبر ۲۰۲۶</span></div>
+  <div class="topline"><div class="crumb">مستندات / راهنمای سیستم</div><span class="version">مبنای بررسی کد · شاخه main</span></div>
 
-  <header class="hero" id="overview">
+  <header class="hero">
     <div class="eyebrow">SHOP MANAGEMENT PLATFORM</div>
     <h1>مستندات ShopPilot</h1>
     <p>راهنمای شناخت، استفاده و یکپارچه‌سازی شاپ‌پایلوت؛ یک سیستم متمرکز برای مدیریت محصولات، سفارش‌ها، مشتریان، موجودی و ارسال فروشگاه‌های آنلاین.</p>
@@ -1560,6 +1547,7 @@ code {
   <section class="section" id="panel">
     <div class="section-head"><div class="num">02</div><h2>پنل مدیریت</h2></div>
     <p class="section-intro">پنل وب محیط اصلی مدیریت فروشگاه است. مدیران با توجه به نقش و سطح دسترسی خود می‌توانند اطلاعات را مشاهده یا مدیریت کنند.</p>
+    <div class="note">پنل مدیریت علاوه بر عملیات روزمره فروشگاه، صف درخواست‌های اتصال حساب تلگرام و سفارش‌های ثبت‌شده از طریق بات را نیز در بخش «درخواست‌های تلگرام» در اختیار مدیر قرار می‌دهد.</div>
     <div class="grid" id="dashboard">
       <article class="card"><h3>داشبورد</h3><p>نمای کلی فروشگاه، آمار کلیدی، خلاصه سفارش‌ها و نمودارهای مدیریتی برای بررسی سریع وضعیت کسب‌وکار.</p><span class="tag">Overview</span><span class="tag">Charts</span></article>
       <article class="card" id="catalog"><h3>محصولات</h3><p>ثبت، مشاهده، ویرایش و حذف محصول؛ مدیریت نام، توضیحات، SKU، دسته‌بندی، قیمت و اطلاعات موجودی. جست‌وجو و فیلتر نیز در دسترس است.</p><span class="tag">Products</span><span class="tag">SKU</span></article>
@@ -1568,19 +1556,45 @@ code {
       <article class="card" id="customers"><h3>مشتریان</h3><p>مدیریت مشخصات مشتری، شماره تماس و آدرس، مشاهده پروفایل و سوابق سفارش‌ها و جست‌وجو و مرتب‌سازی فهرست مشتریان.</p><span class="tag">Customers</span><span class="tag">History</span></article>
       <article class="card" id="shipping"><h3>مدیریت ارسال</h3><p>مدیریت اطلاعات مرسوله، روش و شرکت ارسال، کد رهگیری، هزینه، وضعیت ارسال و تاریخچه تغییر وضعیت. مشتری می‌تواند وضعیت مرسوله خود را از بات پیگیری کند.</p><span class="tag">Shipping</span><span class="tag">Tracking</span></article>
       <article class="card" id="reports"><h3>گزارش‌ها</h3><p>بررسی آمار فروش، تعداد سفارش‌ها و درآمد در قالب گزارش‌ها و نمودارها. خروجی اطلاعات پشتیبانی‌شده در قالب PDF و Excel ارائه می‌شود.</p><span class="tag">Reports</span><span class="tag">PDF / XLSX</span></article>
-      <article class="card"><h3>مدیران و نقش‌ها</h3><p>ایجاد و ویرایش حساب مدیران، فعال یا غیرفعال‌کردن حساب و تعیین نقش و سطح دسترسی برای عملیات مدیریتی.</p><span class="tag">Administrators</span><span class="tag">Roles</span></article>
+      <article class="card"><h3>مدیران و نقش‌ها</h3><p>سه سطح نقش در مدل فعلی تعریف شده است: manager، admin و super_admin. مدیر و ادمین می‌توانند فهرست مدیران را ببینند؛ ایجاد، ویرایش، حذف و فعال/غیرفعال‌سازی حساب مدیر به سطح super_admin محدود شده است.</p><span class="tag">RBAC</span><span class="tag">super_admin</span></article>
       <article class="card"><h3>گزارش فعالیت‌ها</h3><p>ثبت و مشاهده رویدادهای مدیریتی و امنیتی، جست‌وجو و فیلتر تاریخچه فعالیت‌ها و دریافت خروجی از گزارش‌ها.</p><span class="tag">Activity logs</span><span class="tag">Audit trail</span></article>
       <article class="card"><h3>تنظیمات و حساب</h3><p>مدیریت اطلاعات پروفایل، تغییر رمز عبور، مشاهده اطلاعات امنیت حساب و خروج از حساب کاربری.</p><span class="tag">Settings</span><span class="tag">Security</span></article>
+      <article class="card"><h3>درخواست‌های تلگرام</h3><p>مشاهده درخواست‌های اتصال حساب مشتریان، تأیید یا رد درخواست، بررسی سفارش‌های کانال تلگرام و تأیید یا رد رسید پرداخت ارسالی.</p><span class="tag">Telegram requests</span><span class="tag">Receipt review</span></article>
     </div>
+    <h3 class="sub">مدیریت و مرتب‌سازی ردیف‌ها</h3>
+    <p style="color:#aeb9b0;font-size:12px">در جدول‌هایی که قابلیت مرتب‌سازی با کشیدن ردیف فعال شده باشد، می‌توان ردیف‌ها را با Drag &amp; Drop جابه‌جا کرد. این رفتار در کد فعلی در سطح رابط کاربری و DOM انجام می‌شود؛ ترتیب جدید به‌عنوان ترتیب دائمی در پایگاه داده ذخیره نمی‌شود و با بارگذاری مجدد یا اجرای دوباره فیلترها ممکن است به ترتیب اولیه برگردد.</p>
     <h3 class="sub">وضعیت‌های سفارش</h3>
     <table><thead><tr><th>مقدار سیستمی</th><th>عنوان</th><th>توضیح</th></tr></thead><tbody>
       <tr><td><code>pending</code></td><td>در انتظار پرداخت</td><td>سفارش ثبت شده اما هنوز پرداخت آن نهایی نشده است.</td></tr>
       <tr><td><code>processing</code></td><td>در حال پردازش</td><td>سفارش در مرحله آماده‌سازی یا پردازش قرار دارد.</td></tr>
-      <tr><td><code>completed</code></td><td>تکمیل‌شده</td><td>فرآیند سفارش تکمیل شده است.</td></tr>
+      <tr><td><code>completed</code></td><td>پرداخت‌شده</td><td>وضعیت نهایی سفارش در مدل فعلی با عنوان پرداخت‌شده نمایش داده می‌شود.</td></tr>
       <tr><td><code>cancelled</code></td><td>لغوشده</td><td>سفارش لغو شده است.</td></tr>
     </tbody></table>
     <h3 class="sub">رسید پرداخت و ارسال</h3>
-    <p style="color:#aeb9b0;font-size:12px">وضعیت سفارش، وضعیت بررسی رسید پرداخت و وضعیت ارسال/تحویل مفاهیم جداگانه‌ای هستند. برای جلوگیری از ابهام، وضعیت پرداخت نباید با وضعیت پردازش سفارش یا وضعیت مرسوله یکی در نظر گرفته شود. جزئیات و گزینه‌های قابل انتخاب بر اساس نسخه فعال پنل و گردش‌کار فروشگاه تعیین می‌شوند.</p>
+    <p style="color:#aeb9b0;font-size:12px">وضعیت سفارش، وضعیت بررسی رسید پرداخت و وضعیت ارسال/تحویل سه چرخه مستقل هستند. در سفارش‌های تلگرامی، مشتری رسید را ارسال می‌کند و مدیر از بخش درخواست‌های تلگرام آن را بررسی می‌کند. تأیید رسید، وضعیت پرداخت را به approved تغییر می‌دهد و سفارش را وارد مرحله processing می‌کند؛ رد رسید، وضعیت را rejected می‌کند و تا پایان مهلت پرداخت امکان ارسال مجدد رسید وجود دارد.</p>
+    <table><thead><tr><th>وضعیت پرداخت</th><th>معنی</th></tr></thead><tbody>
+      <tr><td><code>not_required</code></td><td>برای این سفارش رسید تلگرامی لازم نیست.</td></tr>
+      <tr><td><code>awaiting_receipt</code></td><td>در انتظار ارسال رسید؛ مهلت پیش‌فرض سفارش تلگرامی ۳۰ دقیقه است.</td></tr>
+      <tr><td><code>submitted</code></td><td>رسید ارسال شده و منتظر بررسی مدیر است.</td></tr>
+      <tr><td><code>approved</code></td><td>رسید توسط مدیر تأیید شده است.</td></tr>
+      <tr><td><code>rejected</code></td><td>رسید رد شده؛ در صورت باقی‌بودن مهلت، مشتری می‌تواند رسید دیگری ارسال کند.</td></tr>
+      <tr><td><code>expired</code></td><td>مهلت پرداخت پایان یافته و سفارش تلگرامی منقضی شده است.</td></tr>
+    </tbody></table>
+    <h3 class="sub">وضعیت‌های مرسوله</h3>
+    <table><thead><tr><th>مقدار سیستمی</th><th>عنوان</th></tr></thead><tbody>
+      <tr><td><code>pending</code></td><td>در انتظار آماده‌سازی</td></tr>
+      <tr><td><code>preparing</code></td><td>در حال آماده‌سازی</td></tr>
+      <tr><td><code>ready_to_ship</code></td><td>آماده ارسال</td></tr>
+      <tr><td><code>shipped</code></td><td>تحویل به شرکت حمل‌ونقل</td></tr>
+      <tr><td><code>in_transit</code></td><td>در مسیر تحویل</td></tr>
+      <tr><td><code>delivered</code></td><td>تحویل داده‌شده</td></tr>
+      <tr><td><code>delivery_failed</code></td><td>عدم موفقیت در تحویل</td></tr>
+      <tr><td><code>returned</code></td><td>مرجوع‌شده</td></tr>
+      <tr><td><code>cancelled</code></td><td>لغو ارسال</td></tr>
+    </tbody></table>
+    <p style="color:#aeb9b0;font-size:12px">تغییر وضعیت مرسوله بر اساس گراف انتقال وضعیت‌های مجاز انجام می‌شود و رویدادهای قبلی در تاریخچه ارسال نگهداری می‌شوند. اطلاعاتی مانند روش ارسال، شرکت حمل‌ونقل، کد رهگیری، هزینه ارسال، تاریخ ارسال و زمان تخمینی تحویل نیز در جزئیات مرسوله قرار می‌گیرند.</p>
+    <h3 class="sub">فیلترهای موجودی و سوابق انبار</h3>
+    <p style="color:#aeb9b0;font-size:12px">فهرست موجودی از جست‌وجو بر اساس نام یا SKU، فیلتر کالاهای کم‌موجود، ناموجود و موجود، و مرتب‌سازی بر اساس نام، SKU، تعداد و زمان ایجاد/به‌روزرسانی پشتیبانی می‌کند. سوابق گردش انبار نیز بر اساس عبارت جست‌وجو، نوع حرکت و بازه زمانی قابل فیلتر است. تغییر موجودی از مسیر عملیات افزایش، کاهش یا اصلاح انجام می‌شود و مقدار منفی موجودی پذیرفته نمی‌شود.</p>
     <h3 class="sub">خروجی اطلاعات</h3>
     <table><thead><tr><th>داده</th><th>فرمت‌های پشتیبانی‌شده</th></tr></thead><tbody><tr><td>سفارش‌ها، محصولات، موجودی، مشتریان و گزارش فعالیت‌ها</td><td>PDF و Excel (.xlsx) در بخش‌های پشتیبانی‌شده</td></tr></tbody></table>
     <div class="note">رابط کاربری با تمرکز بر زبان فارسی، چیدمان راست‌به‌چپ (RTL)، تاریخ شمسی، ارقام فارسی و طراحی واکنش‌گرا توسعه داده شده است.</div>
@@ -1599,15 +1613,16 @@ code {
     <ol style="color:#b3beb5;font-size:12px;padding-right:22px">
       <li>کاربر اطلاعات موردنیاز مانند نام و شماره تلفن را در بات وارد می‌کند.</li>
       <li>درخواست ثبت‌نام با شناسه تلگرام کاربر به API ارسال می‌شود.</li>
-      <li>اگر مشتری متناظر با شماره تلفن از قبل در سیستم وجود داشته باشد، حساب تلگرام می‌تواند به همان مشتری متصل و فعال شود.</li>
-      <li>در صورت نبود مشتری متناظر، درخواست با وضعیت انتظار ثبت می‌شود تا مدیر آن را بررسی و تأیید کند.</li>
+      <li>شماره تلفن باید شماره موبایل ایران با قالب 09xxxxxxxxx باشد؛ قالب‌های +98 و 0098 نیز در نرمال‌سازی پشتیبانی می‌شوند.</li>
+      <li>اگر شماره تلفن به مشتری موجودی تعلق داشته باشد، حساب تلگرام به‌صورت خودکار به همان مشتری متصل و فعال می‌شود.</li>
+      <li>اگر مشتری متناظر پیدا نشود، درخواست با وضعیت pending ثبت می‌شود تا مدیر آن را از بخش درخواست‌های تلگرام تأیید یا رد کند.</li>
     </ol>
     <h3 class="sub">امکانات سمت مشتری</h3>
     <div class="grid">
       <article class="card"><h3>کاتالوگ محصولات</h3><p>مشاهده فهرست محصولات و جزئیات هر محصول از طریق API اختصاصی بات.</p></article>
       <article class="card"><h3>سبد خرید</h3><p>افزودن محصول، تغییر تعداد، حذف یک قلم یا خالی‌کردن سبد؛ تعداد درخواستی با موجودی قابل مقایسه است.</p></article>
       <article class="card"><h3>ثبت و مشاهده سفارش</h3><p>ثبت سفارش با اقلام سبد و مشاهده فهرست سفارش‌های متعلق به حساب فعال.</p></article>
-      <article class="card"><h3>رسید پرداخت</h3><p>ارسال تصویر رسید در بازه مجاز پرداخت. در API فعلی، فرمت‌های JPEG، PNG و WEBP پذیرفته می‌شوند و مهلت پیش‌فرض بارگذاری رسید برای سفارش تلگرامی ۳۰ دقیقه است.</p></article>
+      <article class="card"><h3>رسید پرداخت</h3><p>ارسال تصویر رسید با فیلد multipart با نام <code>receipt</code>. فرمت‌های JPEG، PNG و WEBP پذیرفته می‌شوند. مهلت پیش‌فرض بارگذاری رسید برای سفارش تلگرامی ۳۰ دقیقه است؛ پس از انقضا، API پاسخ 410 می‌دهد.</p></article>
       <article class="card"><h3>پیگیری ارسال</h3><p>مشاهده فهرست مرسوله‌های مشتری یا جزئیات یک سفارش شامل وضعیت، شرکت ارسال، کد رهگیری و تاریخچه تغییرات.</p></article>
       <article class="card"><h3>پروفایل مشتری</h3><p>دریافت اطلاعات حساب متصل و به‌روزرسانی نام یا آدرس از مسیرهای مجاز.</p></article>
     </div>
@@ -1619,7 +1634,7 @@ code {
     <p class="section-intro">API نسخه ۱ برای ارتباط سرویس‌های بیرونی و بات با ShopPilot ارائه شده است. مسیر پایه API در کد فعلی <code>/api/v1</code> است.</p>
     <h3 class="sub">آدرس پایه و احراز هویت</h3>
     <div class="codebox"><div class="codehead"><span>Base URL (نمونه)</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>https://YOUR-SHOP-DOMAIN/api/v1</pre></div>
-    <p style="font-size:12px;color:#aeb9b0">تمام Endpointهای مستندشده در این بخش با توکن API محافظت می‌شوند. توکن باید در هدر Authorization و با الگوی Bearer ارسال شود.</p>
+    <p style="font-size:12px;color:#aeb9b0">تمام Endpointهای این API با توکن مشترک سرویس محافظت می‌شوند. توکن در تنظیمات سرور با کلید <code>API_TOKEN</code> خوانده شده و باید در هدر Authorization با الگوی Bearer ارسال شود. اگر توکن سمت سرور تنظیم نشده باشد، API پاسخ 503 می‌دهد؛ توکن نامعتبر یا غایب پاسخ 401 ایجاد می‌کند.</p>
     <div class="codebox"><div class="codehead"><span>HTTP Headers</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>Authorization: Bearer YOUR_API_TOKEN
 Content-Type: application/json
 Accept: application/json</pre></div>
@@ -1690,14 +1705,14 @@ Accept: application/json</pre></div>
     }
   ]
 }</pre></div>
-    <p style="font-size:12px;color:#aeb9b0">درخواست ایجاد سفارش به customer_id و آرایه غیرخالی products نیاز دارد. حداکثر ۵۰ قلم محصول متفاوت در یک سفارش پذیرفته می‌شود. منطق اصلی ثبت سفارش از سرویس داخلی سفارش استفاده می‌کند.</p>
+    <p style="font-size:12px;color:#aeb9b0">درخواست ایجاد سفارش به <code>customer_id</code> و آرایه غیرخالی <code>products</code> نیاز دارد. حداکثر ۵۰ قلم محصول متفاوت در یک سفارش پذیرفته می‌شود. کانال سفارش از مقدار ارسالی API عمومی دریافت می‌شود؛ برای مسیر اختصاصی بات مشتری، کانال به‌صورت سیستمی <code>telegram</code> ثبت می‌شود و وضعیت پرداخت روی <code>awaiting_receipt</code> قرار می‌گیرد.</p>
 
     <h3 class="sub">Endpointهای ارسال</h3>
     <div class="endpoint-list">
       <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments</code></div><small>فهرست مرسوله‌ها با فیلتر و صفحه‌بندی</small></div>
       <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments/{shipment_id}</code></div><small>جزئیات مرسوله، اقلام سفارش و تاریخچه</small></div>
-      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}</code></div><small>به‌روزرسانی اطلاعات ارسال</small></div>
-      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}/status</code></div><small>تغییر وضعیت مرسوله</small></div>
+      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}</code></div><small>به‌روزرسانی اطلاعات مشتری و ارسال</small></div>
+      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}/status</code></div><small>تغییر وضعیت مرسوله با اعتبارسنجی انتقال مجاز</small></div>
       <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments/{shipment_id}/history</code></div><small>دریافت تاریخچه تغییر وضعیت</small></div>
     </div>
     <p style="font-size:12px;color:#aeb9b0">پارامترهای فیلتر فهرست ارسال شامل page، per_page، search، status و provider هستند.</p>
@@ -1721,6 +1736,23 @@ Accept: application/json</pre></div>
       <tr><td><span class="method post">POST</span></td><td><code>/telegram/orders/{order_number}/receipt</code></td><td>بارگذاری رسید پرداخت (multipart/form-data)</td></tr>
       <tr><td><span class="method get">GET</span></td><td><code>/telegram/shipments</code></td><td>فهرست مرسوله‌های مشتری؛ فیلتر اختیاری order_number</td></tr>
     </tbody></table>
+    <h3 class="sub">نکات تکمیلی API بات مشتری</h3>
+    <ul style="color:#aeb9b0;font-size:12px;padding-right:22px">
+      <li>مسیرهای <code>/telegram/products</code>، <code>/telegram/cart</code> و <code>/telegram/orders</code> به حساب تلگرام فعال نیاز دارند.</li>
+      <li>فهرست محصولات بات صفحه‌بندی می‌شود؛ پارامترهای <code>page</code> و <code>per_page</code> در دسترس‌اند و سقف <code>per_page</code> برابر ۱۰۰ است.</li>
+      <li>افزودن به سبد خرید موجودی محصول را کنترل می‌کند و تعداد نهایی نباید از موجودی بیشتر شود.</li>
+      <li>فهرست سفارش‌های مشتری با صفحه‌بندی ارائه می‌شود؛ مقدار پیش‌فرض <code>per_page</code> برابر ۶ و حداکثر آن ۵۰ است.</li>
+      <li>جزئیات سفارش و مرسوله فقط برای مشتری متصل و متعلق به همان حساب برگردانده می‌شود.</li>
+    </ul>
+    <h3 class="sub">رفتار عملیات سبد خرید</h3>
+    <table><thead><tr><th>متد</th><th>مسیر</th><th>رفتار</th></tr></thead><tbody>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/cart</code></td><td>دریافت اقلام، تعداد کل و مبلغ سبد مشتری فعال</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/cart</code></td><td>افزودن محصول با <code>product_id</code> و <code>quantity</code></td></tr>
+      <tr><td><span class="method patch">PATCH</span></td><td><code>/telegram/cart/{product_id}</code></td><td>تنظیم تعداد جدید؛ اگر تعداد صفر یا منفی باشد، قلم از سبد حذف می‌شود</td></tr>
+      <tr><td><span class="method delete">DELETE</span></td><td><code>/telegram/cart/{product_id}</code></td><td>حذف یک محصول از سبد</td></tr>
+      <tr><td><span class="method delete">DELETE</span></td><td><code>/telegram/cart</code></td><td>خالی‌کردن کامل سبد</td></tr>
+    </tbody></table>
+    <p style="font-size:12px;color:#aeb9b0">در افزودن یا تغییر تعداد، موجودی لحظه‌ای محصول کنترل می‌شود؛ تعداد بیشتر از موجودی پذیرفته نمی‌شود.</p>
     <h3 class="sub">هدر اختصاصی شناسه تلگرام</h3>
     <div class="codebox"><div class="codehead"><span>Telegram request headers</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>Authorization: Bearer YOUR_API_TOKEN
 X-Telegram-User-ID: 123456789
@@ -1736,6 +1768,7 @@ Content-Type: application/json</pre></div>
       <tr><td><span class="method post">POST</span></td><td><code>/telegram/customer-notifications/{account_id}/ack</code></td><td>ثبت پردازش اعلان حساب مشتری</td></tr>
     </tbody></table>
     <div class="note warning">Endpointهای اعلان و انقضای سفارش، مسیرهای عملیاتی سرویس هستند. آن‌ها را مستقیماً در اختیار کلاینت عمومی قرار ندهید و برای اجرای زمان‌بندی‌شده یا پردازش اعلان، از سرویس مورد اعتماد سمت سرور استفاده کنید.</div>
+    <div class="note">در نسخه فعلی مخزن، تأیید یا رد رسید پرداخت از مسیرهای مدیریتی پنل وب انجام می‌شود؛ برای این عملیات Endpoint عمومی REST جداگانه‌ای در API تعریف نشده است. Endpointهای اعلان فقط وضعیت بررسی‌شده را برای بات قابل دریافت می‌کنند و با مسیرهای تأیید مدیریتی یکسان نیستند.</div>
 
     <h3 class="sub">نمونه درخواست با cURL</h3>
     <div class="codebox"><div class="codehead"><span>دریافت محصولات</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>curl -X GET "https://YOUR-SHOP-DOMAIN/api/v1/products?page=1&per_page=20" \
