@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171a18">
+<title>مستندات ShopPilot</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#111412;--panel:#181d1a;--panel2:#202722;--line:#2a342e;--text:#e9eee9;--muted:#9aa79e;--green:#91b79a;--green2:#668f70;--soft:#233329;--code:#101512;--yellow:#d7bd7d;--red:#d98e8e;--sidebar:280px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9}
+a{color:var(--green);text-decoration:none}a:hover{color:#c0ddc6}.layout{min-height:100vh}.sidebar{position:fixed;right:0;top:0;bottom:0;width:var(--sidebar);background:#151a17;border-left:1px solid var(--line);padding:26px 18px;overflow:auto;z-index:20}.brand{display:flex;align-items:center;gap:12px;padding:2px 8px 24px;border-bottom:1px solid var(--line)}.logo{width:42px;height:42px;border-radius:13px;background:#293b2f;display:grid;place-items:center;color:#c5ddca;font-weight:800;font-size:20px}.brand strong{display:block;font-size:17px;letter-spacing:.2px}.brand small{color:var(--muted);font-size:11px}.nav-label{font-size:11px;color:#77847b;margin:24px 10px 8px}.nav a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:9px;color:#aab5ad;font-size:13px;margin:3px 0;transition:.2s}.nav a:hover,.nav a.active{background:#26352b;color:#d9ebdc}.nav a span{width:21px;text-align:center;color:var(--green)}.sidebar-foot{border-top:1px solid var(--line);margin-top:24px;padding:16px 8px;color:#7f8c83;font-size:11px}
+main{margin-right:var(--sidebar);max-width:1250px;padding:48px clamp(22px,5vw,72px) 90px}.topline{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:38px}.crumb{font-size:12px;color:var(--muted)}.version{border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:11px;color:var(--green)}.hero{position:relative;overflow:hidden;padding:44px;border:1px solid #34463a;border-radius:22px;background:linear-gradient(125deg,#202c24,#171d19 65%,#1d2921);margin-bottom:46px}.hero:after{content:"SP";position:absolute;left:35px;bottom:-75px;font-size:230px;font-weight:800;color:#ffffff06;direction:ltr;pointer-events:none}.eyebrow{font-size:11px;color:var(--green);letter-spacing:1px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:12px 0}.hero p{max-width:680px;color:#b5c1b8;font-size:15px;margin:0 0 25px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid #4b6652;background:#304536;color:#e3f0e5;padding:9px 16px;border-radius:9px;font-size:12px;font-family:inherit;cursor:pointer}.btn.secondary{background:transparent;border-color:var(--line);color:#c2cdc4}.meta{display:flex;gap:22px;flex-wrap:wrap;color:#94a398;font-size:11px;margin-top:27px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 48px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px}.stat b{display:block;color:#dce9de;font-size:21px}.stat small{color:var(--muted);font-size:11px}
+.section{margin:0 0 58px;scroll-margin-top:30px}.section-head{display:flex;align-items:center;gap:13px;margin-bottom:20px}.num{width:35px;height:35px;border:1px solid #4c6853;background:#26362b;color:#b9d7bf;border-radius:10px;display:grid;place-items:center;font-size:13px;font-weight:700}.section h2{font-size:24px;margin:0}.section-intro{color:#aab6ad;margin:-8px 0 23px;font-size:13px;max-width:850px}.sub{font-size:17px;margin:28px 0 12px;color:#dce6de}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px}.card h3{font-size:14px;margin:0 0 7px;color:#dce8df}.card p,.card li{font-size:12px;color:#a7b3aa;margin:0}.card ul{padding-right:18px;margin:8px 0 0}.tag{display:inline-block;background:#29382d;color:#bcd8c2;border:1px solid #3b5542;border-radius:6px;padding:1px 8px;font-size:10px;margin:3px}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:12px}.flow span{background:#26372b;color:#d3e4d6;border:1px solid #3c5944;padding:6px 12px;border-radius:8px;font-size:11px}.flow i{color:#788a7c;font-style:normal}
+.note{padding:14px 17px;border-right:3px solid var(--green2);background:#1b261f;border-radius:8px;color:#c1cec4;font-size:12px;margin:18px 0}.warning{border-right-color:var(--yellow);background:#282419;color:#d6cba9}
+table{width:100%;border-collapse:collapse;font-size:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{text-align:right;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#222a24;color:#c7d9ca;font-weight:600}td{color:#b4c0b7}tr:last-child td{border-bottom:0}code,.endpoint{font-family:Consolas,monospace;direction:ltr;unicode-bidi:plaintext;color:#b9d8c0;background:#111713;border:1px solid #2b382f;border-radius:5px;padding:2px 6px;font-size:11px}.endpoint{display:inline-block;white-space:nowrap}.method{display:inline-block;min-width:55px;text-align:center;border-radius:5px;padding:2px 7px;font:700 10px Consolas,sans-serif;direction:ltr}.get{background:#203b2a;color:#a7d6b1}.post{background:#3a3321;color:#e1c98a}.patch,.put{background:#26364a;color:#a9c8e8}.delete{background:#402929;color:#e3a5a5}
+.codebox{position:relative;background:var(--code);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0 20px;direction:ltr;text-align:left}.codehead{display:flex;justify-content:space-between;align-items:center;padding:8px 13px;background:#1a211c;border-bottom:1px solid var(--line);color:#93a197;font-size:10px;direction:rtl}.copy{border:1px solid #39483d;background:#222d25;color:#b9d5bf;border-radius:6px;padding:3px 9px;font:inherit;cursor:pointer}.codebox pre{padding:17px;margin:0;overflow:auto;color:#d1ddd3;font:12px/1.8 Consolas,monospace;white-space:pre}
+.endpoint-list{display:grid;gap:9px}.endpoint-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 13px;background:var(--panel);border:1px solid var(--line);border-radius:9px}.endpoint-row small{color:var(--muted);font-size:11px}.endpoint-row div{display:flex;align-items:center;gap:9px;min-width:0}
+.search{width:100%;background:#151b17;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:10px 13px;font:inherit;font-size:12px;outline:none;margin:0 0 15px}.search:focus{border-color:#64866b}
+.footer{border-top:1px solid var(--line);padding-top:23px;color:#839087;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.mobile-head{display:none}
+@media(max-width:900px){:root{--sidebar:0px}.sidebar{transform:translateX(100%);transition:.25s;width:280px;box-shadow:-15px 0 40px #0007}.sidebar.open{transform:translateX(0)}main{margin:0;padding:24px 20px 60px}.mobile-head{display:flex;align-items:center;gap:12px;margin-bottom:20px}.menu{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:8px;padding:7px 11px;font-size:18px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.hero{padding:27px 22px}.grid{grid-template-columns:1fr}.section h2{font-size:20px}.endpoint-row{align-items:flex-start;flex-direction:column}.topline{margin-bottom:20px}.stats{gap:8px}.stat{padding:12px}}
+@media print{.sidebar,.mobile-head,.hero-actions,.copy,.search{display:none!important}main{margin:0;max-width:none;padding:0}.hero,.card,table,.codebox{break-inside:avoid}body{background:#fff;color:#111}.section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">S</div><div><strong>ShopPilot Docs</strong><small>مستندات فنی و راهنمای سیستم</small></div></div>
+  <div class="nav-label">راهنمای اصلی</div>
+  <nav class="nav">
+    <a href="#overview" class="active"><span>⌂</span>شروع و معرفی</a>
+    <a href="#workflow"><span>↗</span>نحوه عملکرد سیستم</a>
+    <a href="#architecture"><span>▦</span>معماری و فناوری</a>
+  </nav>
+  <div class="nav-label">بخش‌های محصول</div>
+  <nav class="nav">
+    <a href="#panel"><span>▣</span>پنل مدیریت</a>
+    <a href="#dashboard"><span>◫</span>داشبورد</a>
+    <a href="#catalog"><span>▤</span>محصولات و انبار</a>
+    <a href="#orders"><span>▧</span>سفارش‌ها و پرداخت</a>
+    <a href="#customers"><span>♙</span>مشتریان</a>
+    <a href="#shipping"><span>⇢</span>مدیریت ارسال</a>
+    <a href="#reports"><span>▥</span>گزارش‌ها و مدیران</a>
+    <a href="#bot"><span>◉</span>بات تلگرام</a>
+    <a href="#api"><span>⌘</span>API</a>
+  </nav>
+  <div class="nav-label">اطلاعات</div>
+  <nav class="nav"><a href="#security"><span>◇</span>امنیت و دسترسی</a><a href="#support"><span>?</span>پشتیبانی و توسعه</a></nav>
+  <div class="sidebar-foot">Developed by MTA<br>Copyright © 2026 MTA</div>
+</aside>
+<main>
+  <div class="mobile-head"><button class="menu" id="menuBtn" aria-label="باز کردن فهرست">☰</button><b>ShopPilot Documentation</b></div>
+  <div class="topline"><div class="crumb">مستندات / راهنمای سیستم</div><span class="version">نسخه مستندات · دسامبر ۲۰۲۶</span></div>
+
+  <header class="hero" id="overview">
+    <div class="eyebrow">SHOP MANAGEMENT PLATFORM</div>
+    <h1>مستندات ShopPilot</h1>
+    <p>راهنمای شناخت، استفاده و یکپارچه‌سازی شاپ‌پایلوت؛ یک سیستم متمرکز برای مدیریت محصولات، سفارش‌ها، مشتریان، موجودی و ارسال فروشگاه‌های آنلاین.</p>
+    <div class="hero-actions"><a class="btn" href="#workflow">شروع مطالعه <span>←</span></a><button class="btn secondary" onclick="window.print()">چاپ / ذخیره PDF</button></div>
+    <div class="meta"><span>◈ مستندات فارسی</span><span>◈ مناسب مدیران و توسعه‌دهندگان</span><span>◈ وضعیت محصول: در حال توسعه</span></div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b>۴</b><small>بخش اصلی مستندات</small></div>
+    <div class="stat"><b>۵+</b><small>دامنه اصلی API</small></div>
+    <div class="stat"><b>RTL</b><small>رابط فارسی و راست‌چین</small></div>
+    <div class="stat"><b>Flask</b><small>هسته سمت سرور</small></div>
+  </div>
+
+  <section class="section" id="workflow">
+    <div class="section-head"><div class="num">01</div><h2>توضیحات و نحوه عملکرد سیستم</h2></div>
+    <p class="section-intro">ShopPilot با هدف کاهش پراکندگی اطلاعات فروشگاه طراحی شده است. اطلاعات عملیاتی در یک مرکز مدیریت می‌شوند و پنل، بات و سرویس‌های متصل از مسیرهای مشخص با داده‌ها کار می‌کنند.</p>
+    <h3 class="sub">ShopPilot چیست؟</h3>
+    <p style="color:#b5c0b7;font-size:13px">شاپ‌پایلوت یک سیستم مدیریت فروشگاه آنلاین است که به مدیر یا تیم فروش اجازه می‌دهد محصولات، موجودی، سفارش‌ها، مشتریان، پرداخت و ارسال را در یک محیط یکپارچه مدیریت کند. این سیستم برای فروشگاه‌هایی که از اینستاگرام، وب‌سایت یا کانال‌های پیام‌رسان برای جذب و دریافت سفارش استفاده می‌کنند نیز قابل استفاده است.</p>
+    <div class="grid">
+      <article class="card"><h3>مرکزیت اطلاعات</h3><p>اطلاعات محصولات، مشتریان و سفارش‌ها به‌جای نگهداری در فایل‌ها و پیام‌های پراکنده، در پایگاه داده سیستم نگهداری می‌شوند.</p></article>
+      <article class="card"><h3>گردش‌کار یکپارچه</h3><p>از ثبت سفارش تا بررسی پرداخت، آماده‌سازی و ثبت اطلاعات ارسال، مراحل مرتبط در یک مسیر قابل پیگیری قرار می‌گیرند.</p></article>
+      <article class="card"><h3>دسترسی چندگانه</h3><p>مدیر از طریق پنل وب کار می‌کند و قابلیت‌های بات تلگرام از طریق API به داده‌های ShopPilot متصل می‌شوند.</p></article>
+      <article class="card"><h3>قابلیت توسعه</h3><p>ساختار API نسخه‌بندی‌شده است تا اتصال ابزارها و سرویس‌های جانبی با قرارداد مشخص انجام شود.</p></article>
+    </div>
+    <h3 class="sub">گردش کلی اطلاعات</h3>
+    <div class="flow"><span>مدیر / مشتری</span><i>←</i><span>پنل یا بات تلگرام</span><i>←</i><span>API و منطق برنامه</span><i>←</i><span>پایگاه داده</span></div>
+    <p style="color:#aab6ad;font-size:12px;margin-top:12px">در این معماری، رابط کاربری مستقیماً مسئول تغییر ساختار داده نیست؛ درخواست‌ها باید از مسیرهای برنامه و قواعد اعتبارسنجی عبور کنند.</p>
+
+    <h3 class="sub" id="architecture">فناوری‌ها و معماری فنی</h3>
+    <table><thead><tr><th>لایه</th><th>فناوری</th><th>کاربرد</th></tr></thead><tbody>
+      <tr><td>Backend</td><td>Python 3.12+ / Flask 3</td><td>منطق برنامه، مسیرها و سرویس‌ها</td></tr>
+      <tr><td>Frontend</td><td>HTML5, CSS3, JavaScript</td><td>رابط کاربری پنل</td></tr>
+      <tr><td>Template</td><td>Jinja2</td><td>تولید صفحات سمت سرور</td></tr>
+      <tr><td>ORM / Database</td><td>Flask-SQLAlchemy / SQLite</td><td>مدیریت و ذخیره اطلاعات</td></tr>
+      <tr><td>Authentication</td><td>Flask-Login</td><td>مدیریت نشست کاربران پنل</td></tr>
+      <tr><td>Forms / CSRF</td><td>Flask-WTF / WTForms</td><td>اعتبارسنجی فرم و محافظت CSRF</td></tr>
+      <tr><td>Rate limit</td><td>Flask-Limiter</td><td>محدودسازی درخواست‌ها</td></tr>
+      <tr><td>Charts / Export</td><td>Chart.js / ReportLab / openpyxl</td><td>نمودار و خروجی PDF و Excel</td></tr>
+      <tr><td>Testing</td><td>pytest</td><td>آزمون خودکار</td></tr>
+    </tbody></table>
+    <div class="note">پایگاه داده پیش‌فرض نسخه فعلی SQLite است. نوع پایگاه داده و شیوه استقرار باید متناسب با محیط عملیاتی و نیازهای هر نصب تنظیم شود.</div>
+  </section>
+
+  <section class="section" id="panel">
+    <div class="section-head"><div class="num">02</div><h2>پنل مدیریت</h2></div>
+    <p class="section-intro">پنل وب محیط اصلی مدیریت فروشگاه است. مدیران با توجه به نقش و سطح دسترسی خود می‌توانند اطلاعات را مشاهده یا مدیریت کنند.</p>
+    <div class="grid" id="dashboard">
+      <article class="card"><h3>داشبورد</h3><p>نمای کلی فروشگاه، آمار کلیدی، خلاصه سفارش‌ها و نمودارهای مدیریتی برای بررسی سریع وضعیت کسب‌وکار.</p><span class="tag">Overview</span><span class="tag">Charts</span></article>
+      <article class="card" id="catalog"><h3>محصولات</h3><p>ثبت، مشاهده، ویرایش و حذف محصول؛ مدیریت نام، توضیحات، SKU، دسته‌بندی، قیمت و اطلاعات موجودی. جست‌وجو و فیلتر نیز در دسترس است.</p><span class="tag">Products</span><span class="tag">SKU</span></article>
+      <article class="card"><h3>مدیریت موجودی</h3><p>مشاهده موجودی، افزایش و کاهش تعداد کالا، بررسی اقلام کم‌موجود یا ناموجود و مشاهده سوابق تغییرات انبار.</p><span class="tag">Inventory</span><span class="tag">Stock history</span></article>
+      <article class="card" id="orders"><h3>سفارش‌ها</h3><p>ثبت و مشاهده سفارش، مدیریت اقلام، اتصال به مشتری، مشاهده جزئیات و پیگیری وضعیت سفارش. سفارش‌های دریافتی از کانال تلگرام نیز در این جریان ثبت می‌شوند.</p><span class="tag">Orders</span><span class="tag">Order details</span></article>
+      <article class="card" id="customers"><h3>مشتریان</h3><p>مدیریت مشخصات مشتری، شماره تماس و آدرس، مشاهده پروفایل و سوابق سفارش‌ها و جست‌وجو و مرتب‌سازی فهرست مشتریان.</p><span class="tag">Customers</span><span class="tag">History</span></article>
+      <article class="card" id="shipping"><h3>مدیریت ارسال</h3><p>مدیریت اطلاعات مرسوله، روش و شرکت ارسال، کد رهگیری، هزینه، وضعیت ارسال و تاریخچه تغییر وضعیت. مشتری می‌تواند وضعیت مرسوله خود را از بات پیگیری کند.</p><span class="tag">Shipping</span><span class="tag">Tracking</span></article>
+      <article class="card" id="reports"><h3>گزارش‌ها</h3><p>بررسی آمار فروش، تعداد سفارش‌ها و درآمد در قالب گزارش‌ها و نمودارها. خروجی اطلاعات پشتیبانی‌شده در قالب PDF و Excel ارائه می‌شود.</p><span class="tag">Reports</span><span class="tag">PDF / XLSX</span></article>
+      <article class="card"><h3>مدیران و نقش‌ها</h3><p>ایجاد و ویرایش حساب مدیران، فعال یا غیرفعال‌کردن حساب و تعیین نقش و سطح دسترسی برای عملیات مدیریتی.</p><span class="tag">Administrators</span><span class="tag">Roles</span></article>
+      <article class="card"><h3>گزارش فعالیت‌ها</h3><p>ثبت و مشاهده رویدادهای مدیریتی و امنیتی، جست‌وجو و فیلتر تاریخچه فعالیت‌ها و دریافت خروجی از گزارش‌ها.</p><span class="tag">Activity logs</span><span class="tag">Audit trail</span></article>
+      <article class="card"><h3>تنظیمات و حساب</h3><p>مدیریت اطلاعات پروفایل، تغییر رمز عبور، مشاهده اطلاعات امنیت حساب و خروج از حساب کاربری.</p><span class="tag">Settings</span><span class="tag">Security</span></article>
+    </div>
+    <h3 class="sub">وضعیت‌های سفارش</h3>
+    <table><thead><tr><th>مقدار سیستمی</th><th>عنوان</th><th>توضیح</th></tr></thead><tbody>
+      <tr><td><code>pending</code></td><td>در انتظار پرداخت</td><td>سفارش ثبت شده اما هنوز پرداخت آن نهایی نشده است.</td></tr>
+      <tr><td><code>processing</code></td><td>در حال پردازش</td><td>سفارش در مرحله آماده‌سازی یا پردازش قرار دارد.</td></tr>
+      <tr><td><code>completed</code></td><td>تکمیل‌شده</td><td>فرآیند سفارش تکمیل شده است.</td></tr>
+      <tr><td><code>cancelled</code></td><td>لغوشده</td><td>سفارش لغو شده است.</td></tr>
+    </tbody></table>
+    <h3 class="sub">رسید پرداخت و ارسال</h3>
+    <p style="color:#aeb9b0;font-size:12px">وضعیت سفارش، وضعیت بررسی رسید پرداخت و وضعیت ارسال/تحویل مفاهیم جداگانه‌ای هستند. برای جلوگیری از ابهام، وضعیت پرداخت نباید با وضعیت پردازش سفارش یا وضعیت مرسوله یکی در نظر گرفته شود. جزئیات و گزینه‌های قابل انتخاب بر اساس نسخه فعال پنل و گردش‌کار فروشگاه تعیین می‌شوند.</p>
+    <h3 class="sub">خروجی اطلاعات</h3>
+    <table><thead><tr><th>داده</th><th>فرمت‌های پشتیبانی‌شده</th></tr></thead><tbody><tr><td>سفارش‌ها، محصولات، موجودی، مشتریان و گزارش فعالیت‌ها</td><td>PDF و Excel (.xlsx) در بخش‌های پشتیبانی‌شده</td></tr></tbody></table>
+    <div class="note">رابط کاربری با تمرکز بر زبان فارسی، چیدمان راست‌به‌چپ (RTL)، تاریخ شمسی، ارقام فارسی و طراحی واکنش‌گرا توسعه داده شده است.</div>
+  </section>
+
+  <section class="section" id="bot">
+    <div class="section-head"><div class="num">03</div><h2>بات تلگرام</h2></div>
+    <p class="section-intro">بات تلگرام یک رابط مکمل برای ارتباط کاربران با ShopPilot است. عملیات بات از طریق API با داده‌های اصلی فروشگاه تعامل می‌کند؛ بنابراین ثبت سفارش یا تغییر اطلاعات باید در سیستم مرکزی قابل مشاهده و پیگیری باشد.</p>
+    <div class="grid">
+      <article class="card"><h3>بات مدیریت</h3><p>برای مدیر فروشگاه طراحی شده و می‌تواند دسترسی سریع به عملیات مدیریتی و اعلان‌های مرتبط با فروشگاه فراهم کند؛ دامنه دسترسی باید با نقش مدیر و مجوزهای تعریف‌شده هماهنگ باشد.</p><span class="tag">Admin workflow</span><span class="tag">Notifications</span></article>
+      <article class="card"><h3>بات مشتری</h3><p>برای مشتریان فروشگاه است و مسیرهای ثبت‌نام و اتصال حساب، مشاهده محصولات، سبد خرید، ثبت سفارش و پیگیری سفارش و مرسوله را در اختیار قرار می‌دهد.</p><span class="tag">Customer account</span><span class="tag">Shopping</span></article>
+    </div>
+    <h3 class="sub">فرآیند استفاده مشتری</h3>
+    <div class="flow"><span>شروع بات</span><i>←</i><span>ثبت‌نام / اتصال حساب</span><i>←</i><span>مشاهده محصولات</span><i>←</i><span>سبد خرید</span><i>←</i><span>ثبت سفارش</span><i>←</i><span>رسید و پیگیری</span></div>
+    <h3 class="sub">ثبت‌نام و اتصال حساب</h3>
+    <ol style="color:#b3beb5;font-size:12px;padding-right:22px">
+      <li>کاربر اطلاعات موردنیاز مانند نام و شماره تلفن را در بات وارد می‌کند.</li>
+      <li>درخواست ثبت‌نام با شناسه تلگرام کاربر به API ارسال می‌شود.</li>
+      <li>اگر مشتری متناظر با شماره تلفن از قبل در سیستم وجود داشته باشد، حساب تلگرام می‌تواند به همان مشتری متصل و فعال شود.</li>
+      <li>در صورت نبود مشتری متناظر، درخواست با وضعیت انتظار ثبت می‌شود تا مدیر آن را بررسی و تأیید کند.</li>
+    </ol>
+    <h3 class="sub">امکانات سمت مشتری</h3>
+    <div class="grid">
+      <article class="card"><h3>کاتالوگ محصولات</h3><p>مشاهده فهرست محصولات و جزئیات هر محصول از طریق API اختصاصی بات.</p></article>
+      <article class="card"><h3>سبد خرید</h3><p>افزودن محصول، تغییر تعداد، حذف یک قلم یا خالی‌کردن سبد؛ تعداد درخواستی با موجودی قابل مقایسه است.</p></article>
+      <article class="card"><h3>ثبت و مشاهده سفارش</h3><p>ثبت سفارش با اقلام سبد و مشاهده فهرست سفارش‌های متعلق به حساب فعال.</p></article>
+      <article class="card"><h3>رسید پرداخت</h3><p>ارسال تصویر رسید در بازه مجاز پرداخت. در API فعلی، فرمت‌های JPEG، PNG و WEBP پذیرفته می‌شوند و مهلت پیش‌فرض بارگذاری رسید برای سفارش تلگرامی ۳۰ دقیقه است.</p></article>
+      <article class="card"><h3>پیگیری ارسال</h3><p>مشاهده فهرست مرسوله‌های مشتری یا جزئیات یک سفارش شامل وضعیت، شرکت ارسال، کد رهگیری و تاریخچه تغییرات.</p></article>
+      <article class="card"><h3>پروفایل مشتری</h3><p>دریافت اطلاعات حساب متصل و به‌روزرسانی نام یا آدرس از مسیرهای مجاز.</p></article>
+    </div>
+    <div class="note warning">نکته توسعه: مخزن کد بات و نسخه اجرایی آن ممکن است مستقل از مخزن پنل منتشر شوند. این مستندات رفتار و قابلیت‌های قابل پشتیبانی در سطح محصول و API را توصیف می‌کند؛ جزئیات منوها، فرمان‌ها و تنظیمات استقرار بات باید با نسخه‌ای که واقعاً Deploy شده تطبیق داده شوند.</div>
+  </section>
+
+  <section class="section" id="api">
+    <div class="section-head"><div class="num">04</div><h2>مستندات API</h2></div>
+    <p class="section-intro">API نسخه ۱ برای ارتباط سرویس‌های بیرونی و بات با ShopPilot ارائه شده است. مسیر پایه API در کد فعلی <code>/api/v1</code> است.</p>
+    <h3 class="sub">آدرس پایه و احراز هویت</h3>
+    <div class="codebox"><div class="codehead"><span>Base URL (نمونه)</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>https://YOUR-SHOP-DOMAIN/api/v1</pre></div>
+    <p style="font-size:12px;color:#aeb9b0">تمام Endpointهای مستندشده در این بخش با توکن API محافظت می‌شوند. توکن باید در هدر Authorization و با الگوی Bearer ارسال شود.</p>
+    <div class="codebox"><div class="codehead"><span>HTTP Headers</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>Authorization: Bearer YOUR_API_TOKEN
+Content-Type: application/json
+Accept: application/json</pre></div>
+    <div class="note warning">توکن API را داخل کد سمت مرورگر، مخزن عمومی یا پیام‌های قابل مشاهده برای مشتری قرار ندهید. توکن باید فقط در محیط امن سرور یا سرویس مورد اعتماد نگهداری شود.</div>
+
+    <h3 class="sub">قالب پاسخ‌ها</h3>
+    <p style="font-size:12px;color:#aeb9b0">پاسخ موفق و خطا از ساختارهای JSON مشخص استفاده می‌کنند:</p>
+    <div class="grid">
+      <div class="codebox"><div class="codehead"><span>موفق</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>{
+  "success": true,
+  "message": "Success",
+  "data": {}
+}</pre></div>
+      <div class="codebox"><div class="codehead"><span>خطا</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>{
+  "success": false,
+  "message": "Error message",
+  "errors": {}
+}</pre></div>
+    </div>
+    <h3 class="sub">کدهای HTTP متداول</h3>
+    <table><thead><tr><th>کد</th><th>معنی</th></tr></thead><tbody>
+      <tr><td><code>200</code></td><td>درخواست با موفقیت انجام شد.</td></tr><tr><td><code>201</code></td><td>منبع جدید ایجاد شد.</td></tr><tr><td><code>400</code></td><td>درخواست یا ورودی نامعتبر است.</td></tr><tr><td><code>401</code></td><td>توکن نامعتبر یا ارسال نشده است.</td></tr><tr><td><code>403</code></td><td>حساب یا دسترسی مجاز نیست.</td></tr><tr><td><code>404</code></td><td>منبع موردنظر پیدا نشد.</td></tr><tr><td><code>409</code></td><td>تعارض با وضعیت فعلی منبع.</td></tr><tr><td><code>410</code></td><td>مهلت یا منبع موردنظر منقضی شده است.</td></tr><tr><td><code>422</code></td><td>داده از نظر اعتبارسنجی قابل قبول نیست.</td></tr><tr><td><code>503</code></td><td>احراز هویت API در سرور پیکربندی نشده است.</td></tr>
+    </tbody></table>
+
+    <h3 class="sub">Endpointهای محصولات</h3>
+    <div class="endpoint-list">
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/products</code></div><small>دریافت فهرست محصولات با صفحه‌بندی و جست‌وجو</small></div>
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/products/{product_id}</code></div><small>دریافت جزئیات یک محصول</small></div>
+    </div>
+    <h3 class="sub">پارامترهای GET /products</h3>
+    <table><thead><tr><th>پارامتر</th><th>نوع</th><th>توضیح</th></tr></thead><tbody><tr><td><code>page</code></td><td>Integer</td><td>شماره صفحه؛ پیش‌فرض ۱</td></tr><tr><td><code>per_page</code></td><td>Integer</td><td>تعداد در هر صفحه؛ پیش‌فرض ۲۰ و حداکثر ۱۰۰</td></tr><tr><td><code>search</code></td><td>String</td><td>جست‌وجو در نام محصول یا SKU</td></tr></tbody></table>
+
+    <h3 class="sub">Endpointهای مشتریان</h3>
+    <div class="endpoint-list">
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/customers</code></div><small>فهرست مشتریان؛ جست‌وجو بر اساس نام یا تلفن</small></div>
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/customers/{customer_id}</code></div><small>جزئیات یک مشتری</small></div>
+      <div class="endpoint-row"><div><span class="method post">POST</span><code class="endpoint">/customers</code></div><small>ایجاد مشتری جدید</small></div>
+    </div>
+    <h3 class="sub">نمونه بدنه ایجاد مشتری</h3>
+    <div class="codebox"><div class="codehead"><span>JSON Body</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>{
+  "full_name": "Customer Name",
+  "phone": "09xxxxxxxxx",
+  "address": "Customer address",
+  "notes": "Optional notes"
+}</pre></div>
+
+    <h3 class="sub">Endpointهای سفارش‌ها</h3>
+    <div class="endpoint-list">
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/orders</code></div><small>فهرست سفارش‌ها؛ امکان فیلتر وضعیت</small></div>
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/orders/{order_id}</code></div><small>جزئیات سفارش به همراه اقلام</small></div>
+      <div class="endpoint-row"><div><span class="method post">POST</span><code class="endpoint">/orders</code></div><small>ایجاد سفارش برای مشتری موجود</small></div>
+      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/orders/{order_id}/status</code></div><small>تغییر وضعیت سفارش</small></div>
+    </div>
+    <h3 class="sub">پارامترهای فهرست سفارش‌ها</h3>
+    <table><thead><tr><th>پارامتر</th><th>توضیح</th></tr></thead><tbody><tr><td><code>page</code></td><td>شماره صفحه؛ پیش‌فرض ۱</td></tr><tr><td><code>per_page</code></td><td>تعداد در صفحه؛ پیش‌فرض ۲۰ و حداکثر ۱۰۰</td></tr><tr><td><code>status</code></td><td>فیلتر وضعیت معتبر سفارش</td></tr></tbody></table>
+    <h3 class="sub">نمونه ایجاد سفارش</h3>
+    <div class="codebox"><div class="codehead"><span>POST /orders · JSON Body</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>{
+  "customer_id": 12,
+  "customer_phone": "09xxxxxxxxx",
+  "customer_address": "Customer address",
+  "description": "Order note",
+  "status": "pending",
+  "channel": "telegram",
+  "products": [
+    {
+      "product_id": 5,
+      "quantity": 2
+    }
+  ]
+}</pre></div>
+    <p style="font-size:12px;color:#aeb9b0">درخواست ایجاد سفارش به customer_id و آرایه غیرخالی products نیاز دارد. حداکثر ۵۰ قلم محصول متفاوت در یک سفارش پذیرفته می‌شود. منطق اصلی ثبت سفارش از سرویس داخلی سفارش استفاده می‌کند.</p>
+
+    <h3 class="sub">Endpointهای ارسال</h3>
+    <div class="endpoint-list">
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments</code></div><small>فهرست مرسوله‌ها با فیلتر و صفحه‌بندی</small></div>
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments/{shipment_id}</code></div><small>جزئیات مرسوله، اقلام سفارش و تاریخچه</small></div>
+      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}</code></div><small>به‌روزرسانی اطلاعات ارسال</small></div>
+      <div class="endpoint-row"><div><span class="method patch">PATCH</span><code class="endpoint">/shipments/{shipment_id}/status</code></div><small>تغییر وضعیت مرسوله</small></div>
+      <div class="endpoint-row"><div><span class="method get">GET</span><code class="endpoint">/shipments/{shipment_id}/history</code></div><small>دریافت تاریخچه تغییر وضعیت</small></div>
+    </div>
+    <p style="font-size:12px;color:#aeb9b0">پارامترهای فیلتر فهرست ارسال شامل page، per_page، search، status و provider هستند.</p>
+
+    <h3 class="sub">Endpointهای اتصال تلگرام</h3>
+    <p style="font-size:12px;color:#aeb9b0">این مسیرها برای گردش‌کار بات مشتری در نظر گرفته شده‌اند. علاوه بر Bearer Token، مسیرهای مختص حساب مشتری به شناسه تلگرام معتبر و حساب فعال متصل نیاز دارند.</p>
+    <table><thead><tr><th>متد</th><th>مسیر</th><th>کاربرد</th></tr></thead><tbody>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/register</code></td><td>ثبت‌نام یا درخواست اتصال حساب؛ دریافت X-Telegram-User-ID</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/me</code></td><td>دریافت حساب مشتری متصل</td></tr>
+      <tr><td><span class="method put">PUT</span></td><td><code>/telegram/me</code></td><td>به‌روزرسانی نام یا آدرس مشتری</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/products</code></td><td>فهرست محصولات برای بات</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/products/{product_id}</code></td><td>جزئیات محصول</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/cart</code></td><td>مشاهده سبد خرید</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/cart</code></td><td>افزودن محصول به سبد</td></tr>
+      <tr><td><span class="method patch">PATCH</span></td><td><code>/telegram/cart/{product_id}</code></td><td>تغییر تعداد یک محصول</td></tr>
+      <tr><td><span class="method delete">DELETE</span></td><td><code>/telegram/cart/{product_id}</code></td><td>حذف یک محصول از سبد</td></tr>
+      <tr><td><span class="method delete">DELETE</span></td><td><code>/telegram/cart</code></td><td>خالی‌کردن سبد خرید</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/orders</code></td><td>فهرست سفارش‌های مشتری فعال</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/orders/{order_number}</code></td><td>جزئیات سفارش متعلق به مشتری</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/orders</code></td><td>ثبت سفارش مشتری از بات</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/orders/{order_number}/receipt</code></td><td>بارگذاری رسید پرداخت (multipart/form-data)</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/shipments</code></td><td>فهرست مرسوله‌های مشتری؛ فیلتر اختیاری order_number</td></tr>
+    </tbody></table>
+    <h3 class="sub">هدر اختصاصی شناسه تلگرام</h3>
+    <div class="codebox"><div class="codehead"><span>Telegram request headers</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>Authorization: Bearer YOUR_API_TOKEN
+X-Telegram-User-ID: 123456789
+Content-Type: application/json</pre></div>
+    <div class="note">شناسه تلگرام به‌تنهایی جایگزین توکن API نیست. سرور ابتدا توکن سرویس را بررسی می‌کند و سپس در Endpointهای مشتری، حساب تلگرام را به مشتری فعال متناظر متصل می‌کند.</div>
+
+    <h3 class="sub">Endpointهای اعلان و عملیات داخلی تلگرام</h3>
+    <table><thead><tr><th>متد</th><th>مسیر</th><th>کاربرد</th></tr></thead><tbody>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/expire-orders</code></td><td>منقضی‌کردن سفارش‌های تلگرامی پرداخت‌نشده پس از پایان مهلت</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/payment-notifications</code></td><td>دریافت اعلان‌های پرداخت بررسی‌شده و ارسال‌نشده</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/payment-notifications/{order_id}/ack</code></td><td>ثبت تأیید پردازش اعلان پرداخت</td></tr>
+      <tr><td><span class="method get">GET</span></td><td><code>/telegram/customer-notifications</code></td><td>دریافت اعلان‌های تغییر وضعیت حساب تلگرام مشتری</td></tr>
+      <tr><td><span class="method post">POST</span></td><td><code>/telegram/customer-notifications/{account_id}/ack</code></td><td>ثبت پردازش اعلان حساب مشتری</td></tr>
+    </tbody></table>
+    <div class="note warning">Endpointهای اعلان و انقضای سفارش، مسیرهای عملیاتی سرویس هستند. آن‌ها را مستقیماً در اختیار کلاینت عمومی قرار ندهید و برای اجرای زمان‌بندی‌شده یا پردازش اعلان، از سرویس مورد اعتماد سمت سرور استفاده کنید.</div>
+
+    <h3 class="sub">نمونه درخواست با cURL</h3>
+    <div class="codebox"><div class="codehead"><span>دریافت محصولات</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>curl -X GET "https://YOUR-SHOP-DOMAIN/api/v1/products?page=1&per_page=20" \
+  -H "Authorization: Bearer YOUR_API_TOKEN" \
+  -H "Accept: application/json"</pre></div>
+    <h3 class="sub">نمونه درخواست پایتون</h3>
+    <div class="codebox"><div class="codehead"><span>Python · requests</span><button class="copy" onclick="copyCode(this)">کپی</button></div><pre>import requests
+
+BASE_URL = "https://YOUR-SHOP-DOMAIN/api/v1"
+API_TOKEN = "YOUR_API_TOKEN"
+
+response = requests.get(
+    f"{BASE_URL}/products",
+    headers={
+        "Authorization": f"Bearer {API_TOKEN}",
+        "Accept": "application/json",
+    },
+    params={"page": 1, "per_page": 20},
+    timeout=15,
+)
+
+response.raise_for_status()
+payload = response.json()
+
+if payload.get("success"):
+    products = payload["data"]["products"]
+    for product in products:
+        print(product)</pre></div>
+    <h3 class="sub">صفحه‌بندی</h3>
+    <p style="font-size:12px;color:#aeb9b0">فهرست‌های محصولات، مشتریان و سفارش‌ها داده صفحه‌بندی‌شده برمی‌گردانند. فیلدهای دقیق pagination بسته به Endpoint کمی متفاوت است؛ معمولاً شامل page، per_page، total و pages است و برخی مسیرها has_next و has_prev نیز دارند.</p>
+  </section>
+
+  <section class="section" id="security">
+    <div class="section-head"><div class="num">05</div><h2>امنیت و دسترسی</h2></div>
+    <div class="grid">
+      <article class="card"><h3>احراز هویت پنل</h3><p>ورود مدیران و مدیریت نشست کاربری از طریق سازوکار احراز هویت برنامه انجام می‌شود.</p></article>
+      <article class="card"><h3>رمز عبور</h3><p>رمزهای عبور باید به‌صورت امن Hash شوند و از نگهداری متن خام آن‌ها خودداری شود.</p></article>
+      <article class="card"><h3>محافظت درخواست‌ها</h3><p>فرم‌های پنل از CSRF محافظت می‌شوند و تلاش‌های ورود با محدودیت نرخ کنترل می‌شوند.</p></article>
+      <article class="card"><h3>API Token</h3><p>توکن API در هدر Authorization بررسی می‌شود و مقایسه توکن با روش امن انجام می‌شود.</p></article>
+      <article class="card"><h3>سطح دسترسی</h3><p>دسترسی عملیات مدیریتی باید بر اساس نقش و مجوز حساب کنترل شود.</p></article>
+      <article class="card"><h3>ثبت رویداد</h3><p>رویدادهای مدیریتی و امنیتی در گزارش فعالیت‌ها قابل بررسی هستند.</p></article>
+    </div>
+    <div class="note warning">برای استقرار Production، HTTPS، کلیدهای محرمانه اختصاصی، Cookieهای امن، محدودسازی دسترسی فایل‌ها و نسخه پشتیبان کنترل‌شده ضروری‌اند. مستندات به‌تنهایی تضمین‌کننده امن‌بودن محیط استقرار نیست.</div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="section-head"><div class="num">06</div><h2>پشتیبانی، مخازن و توسعه</h2></div>
+    <div class="grid">
+      <article class="card"><h3>مخزن اصلی ShopPilot</h3><p>کد پنل وب، منطق برنامه و API.</p><a href="https://github.com/MTA2931/shop-pilot" target="_blank" rel="noopener">مشاهده مخزن در GitHub ↗</a></article>
+      <article class="card"><h3>گزارش مشکل و پیشنهاد</h3><p>برای گزارش خطا، پیشنهاد قابلیت یا پیگیری توسعه از Issues استفاده کنید.</p><a href="https://github.com/MTA2931/shop-pilot/issues" target="_blank" rel="noopener">ثبت Issue ↗</a></article>
+    </div>
+    <h3 class="sub">راهنمای گزارش خطا</h3>
+    <ul style="color:#aeb9b0;font-size:12px;padding-right:22px"><li>شرح دقیق مشکل و نتیجه مورد انتظار را بنویسید.</li><li>مراحل بازتولید خطا را به‌ترتیب ثبت کنید.</li><li>در صورت وجود، پیام خطا و زمان وقوع را اضافه کنید.</li><li>هیچ‌گاه رمز عبور، API Token یا اطلاعات خصوصی مشتری را در گزارش عمومی قرار ندهید.</li></ul>
+  </section>
+
+  <footer class="footer"><span><b>ShopPilot</b> · مدیریت هوشمندتر، فروش سازمان‌یافته‌تر.</span><span>Developed by MTA · Copyright © 2026 MTA</span></footer>
+</main>
+</div>
+<script>
+const sidebar=document.getElementById('sidebar');
+document.getElementById('menuBtn')?.addEventListener('click',()=>sidebar.classList.toggle('open'));
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active');sidebar.classList.remove('open')}));
+function copyCode(button){
+ const text=button.closest('.codebox').querySelector('pre').innerText;
+ navigator.clipboard.writeText(text).then(()=>{const old=button.textContent;button.textContent='کپی شد ✓';setTimeout(()=>button.textContent=old,1400)}).catch(()=>{button.textContent='کپی ناموفق'});
+}
+const sections=[...document.querySelectorAll('main section[id], main header[id]')];
+const links=[...document.querySelectorAll('.nav a')];
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id))}
+ }),{rootMargin:'-20% 0px -70% 0px'});
+ sections.forEach(section=>observer.observe(section));
+}
+</script>
+</body>
+</html>
